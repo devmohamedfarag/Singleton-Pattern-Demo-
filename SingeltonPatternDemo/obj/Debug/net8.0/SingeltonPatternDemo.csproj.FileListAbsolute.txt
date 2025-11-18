@@ -1,0 +1,14 @@
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\bin\Debug\net8.0\SingeltonPatternDemo.exe
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\bin\Debug\net8.0\SingeltonPatternDemo.deps.json
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\bin\Debug\net8.0\SingeltonPatternDemo.runtimeconfig.json
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\bin\Debug\net8.0\SingeltonPatternDemo.dll
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\bin\Debug\net8.0\SingeltonPatternDemo.pdb
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.GeneratedMSBuildEditorConfig.editorconfig
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.AssemblyInfoInputs.cache
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.AssemblyInfo.cs
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.csproj.CoreCompileInputs.cache
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.dll
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\refint\SingeltonPatternDemo.dll
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.pdb
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\SingeltonPatternDemo.genruntimeconfig.cache
+E:\Other\M.F.projects\SingeltonPatternDemo\SingeltonPatternDemo\obj\Debug\net8.0\ref\SingeltonPatternDemo.dll
