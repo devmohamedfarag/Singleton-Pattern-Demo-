@@ -10,18 +10,32 @@
         }
 
         private static Object _lock = new();
+       
         private static CurrencyConverter _instance;
-        public static CurrencyConverter Instance
+        
+        /*  Property based Singleton
+       public static CurrencyConverter Instance
+       {
+           get
+           {
+               lock (_lock)
+               {
+                   if (_instance == null)
+                       _instance = new();
+               }
+               return _instance;
+           }
+       }*/
+
+        //  Method based Singleton
+        public static CurrencyConverter GetInstance()
         {
-            get
+            lock (_lock)
             {
-                lock (_lock)
-                {
-                    if (_instance == null)
-                        _instance = new();
-                }
-                return _instance;
+                if (_instance == null)
+                    _instance = new();
             }
+            return _instance;
         }
         private void LoadExchangeRates()
         {

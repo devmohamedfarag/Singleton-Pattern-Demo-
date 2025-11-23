@@ -11,7 +11,8 @@ while (true)
     Console.Write("Enter Amount: ");
     var amount = decimal.Parse(Console.ReadLine()); 
      
-    var exchangedAmount = CurrencyConverter.Instance.Convert(baseCurrency, targetCurrency, amount);
+   // var exchangedAmount = CurrencyConverter.Instance.Convert(baseCurrency, targetCurrency, amount);
+    var exchangedAmount = CurrencyConverter.GetInstance().Convert(baseCurrency, targetCurrency, amount);
     Console.WriteLine($"{amount} {baseCurrency} = {exchangedAmount} {targetCurrency}");
     Console.WriteLine("*----------------------------------------*");
 }
