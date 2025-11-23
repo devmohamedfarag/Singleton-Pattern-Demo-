@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|e:\\other\\m.f.projects\\singeltonpatterndemo\\singeltonpatterndemo\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|solutionrelative:singeltonpatterndemo\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|e:\\other\\m.f.projects\\singeltonpatterndemo\\singeltonpatterndemo\\currencyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|solutionrelative:singeltonpatterndemo\\currencyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|e:\\other\\m.f.projects\\singeltonpatterndemo\\singeltonpatterndemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|solutionrelative:singeltonpatterndemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|e:\\other\\m.f.projects\\singeltonpatterndemo\\singeltonpatterndemo\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDA42511-E172-4F43-96ED-624FA49403C5}|SingeltonPatternDemo\\SingeltonPatternDemo.csproj|solutionrelative:singeltonpatterndemo\\exchangerate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,12 +39,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CurrencyConverter.cs",
+              "DocumentMoniker": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\SingeltonPatternDemo\\CurrencyConverter.cs",
+              "RelativeDocumentMoniker": "SingeltonPatternDemo\\CurrencyConverter.cs",
+              "ToolTip": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\SingeltonPatternDemo\\CurrencyConverter.cs",
+              "RelativeToolTip": "SingeltonPatternDemo\\CurrencyConverter.cs",
+              "ViewState": "AQIAACkAAAAADgAAAAD4vzcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:49:25.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ExchangeRate.cs",
               "DocumentMoniker": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\SingeltonPatternDemo\\ExchangeRate.cs",
               "RelativeDocumentMoniker": "SingeltonPatternDemo\\ExchangeRate.cs",
               "ToolTip": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\SingeltonPatternDemo\\ExchangeRate.cs",
               "RelativeToolTip": "SingeltonPatternDemo\\ExchangeRate.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAsAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-15T11:50:56.6Z",
               "EditorCaption": ""
@@ -53,9 +70,10 @@
               "RelativeDocumentMoniker": "SingeltonPatternDemo\\Program.cs",
               "ToolTip": "E:\\Other\\M.F.projects\\SingeltonPatternDemo\\SingeltonPatternDemo\\Program.cs",
               "RelativeToolTip": "SingeltonPatternDemo\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAA0AAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA4AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-15T11:34:18.15Z"
+              "WhenOpened": "2025-11-15T11:34:18.15Z",
+              "EditorCaption": ""
             }
           ]
         }
